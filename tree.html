@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <title>Дерево навыков - Far Cry 3: Skill Tree</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <a class="header__logo" href="index.html">Far Cry 3: Skill Tree</a>
+        <nav class="header__nav">
+            <a class="header__link" href="index.html">Главная</a>
+            <a class="header__link--active" href="tree.html">Дерево навыков</a>
+            <a class="header__link" href="catalog.html">Каталог навыков</a>
+            <a class="header__link" href="branches.html">Пути развития</a>
+            <a class="header__link" href="about.html">О проекте</a>
+        </nav>
+        <button class="header__theme-toggle" type="button">переключить тему</button>
+    </header>
+    <main class="tree">
+        <section class="tree__intro">
+            <h1>Дерево навыков</h1>
+            <p>Выберите имеющееся у вас количество очков навыков (до 54), далее выбирайте
+                ветки и навыки, которые хотите активировать. Отслеживайте оставшиеся очки навыков
+                и текущий путь развития.
+            </p>
+        </section>
+        <section class="points">
+            <input class="points__slider" type="range" id="starting-points" min="0" max="54" value="0">
+            <button class="points__reset" type="button" id="reset">Сбросить</button>
+            <p>Доступно очков навыков: <span id="current-points">0</span></p>
+            <p>Очков потрачено по ветку Цапли: <span id="point-heron">0</span></p>
+            <p>Очков потрачено по ветку Акулы: <span id="point-shark">0</span></p>
+            <p>Очков потрачено по ветку Паука: <span id="point-spider">0</span></p>
+            <p>Ваш стиль боя: <span id="battle-style"></span></p>
+        </section>
+        <section class="tree__body">
+            <nav class="branch-tabs">
+                <button class="branch-tabs__button--active" type="button" id="branch-heron">
+                    Цапля
+                </button>
+                <button class="branch-tabs__button" type="button" id="branch-shark">
+                    Акула
+                </button>
+                <button class="branch-tabs__button" type="button" id="branch-spider">
+                    Паук
+                </button>
+            </nav>
+            <div class="branch" id="branch-heron">
+                <h2 class="branch__title">Ветка Цапли</h2>
+                <div class="skill-tree">
+                    <!--add lines between skills-->
+                    <svg class="skill-tree__lines"></svg>
+                    <div class="skill-tree__row" data-row="1">
+                        <button type="button" class="skill-tree__skill" id="skill-heron-1" aria-pressed="false">Навык 1</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-2" aria-pressed="false">Навык 2</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-3" aria-pressed="false">Навык 3</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-4" aria-pressed="false">Навык 4</button>
+                    </div>
+                    <div class="skill-tree__row" data-row="2">
+                        <button type="button" class="skill-tree__skill" id="skill-heron-5" aria-pressed="false">Навык 5</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-6" aria-pressed="false">Навык 6</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-7" aria-pressed="false">Навык 7</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-8" aria-pressed="false">Навык 8</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-9" aria-pressed="false">Навык 9</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-10" aria-pressed="false">Навык 10</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-11" aria-pressed="false">Навык 11</button>
+                    </div>
+                    <div class="skill-tree__row" data-row="3">
+                        <button type="button" class="skill-tree__skill" id="skill-heron-12" aria-pressed="false">Навык 12</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-13" aria-pressed="false">Навык 13</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-14" aria-pressed="false">Навык 14</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-15" aria-pressed="false">Навык 15</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-16" aria-pressed="false">Навык 16</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-17" aria-pressed="false">Навык 17</button>
+                        <button type="button" class="skill-tree__skill" id="skill-heron-18" aria-pressed="false">Навык 18</button>
+                    </div>
+                </div>
+            </div>
+            <div class="branch--hidden" id="branch-shark">
+                <h2 class="branch__title">Ветка Акулы</h2>
+
+                <div class="skill-tree">
+
+                    <svg class="skill-tree__liness"></svg>
+                    <div class="skill-tree__row" data-row="1">
+                        <button type="button" class="skill-tree__skill" id="skill-shark-1" aria-pressed="false">Навык 1</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-2" aria-pressed="false">Навык 2</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-3" aria-pressed="false">Навык 3</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-4" aria-pressed="false">Навык 4</button>
+                    </div>
+                    <div class="skill-tree__row" data-row="2">
+                        <button type="button" class="skill-tree__skill" id="skill-shark-5" aria-pressed="false">Навык 5</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-6" aria-pressed="false">Навык 6</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-7" aria-pressed="false">Навык 7</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-8" aria-pressed="false">Навык 8</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-9" aria-pressed="false">Навык 9</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-10" aria-pressed="false">Навык 10</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-11" aria-pressed="false">Навык 11</button>
+                    </div>
+                    <div class="skill-tree__row" data-row="3">
+                        <button type="button" class="skill-tree__skill" id="skill-shark-12" aria-pressed="false">Навык 12</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-13" aria-pressed="false">Навык 13</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-14" aria-pressed="false">Навык 14</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-15" aria-pressed="false">Навык15</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-16" aria-pressed="false">Навык 16</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-17" aria-pressed="false">Навык 17</button>
+                        <button type="button" class="skill-tree__skill" id="skill-shark-18" aria-pressed="false">Навык 18</button>
+                    </div>
+                </div>
+            </div>
+            <div class="branch--hidden" id="branch-spider">
+                <h2 class="branch__title">Ветка Паука</h2>
+
+                <div class="skill-tree">
+                    <svg class="skill-tree__lines"></svg>
+                    <div class="skill-tree__row" data-row="1">
+                        <button type="button" class="skill-tree__skill" id="skill-spider-1" aria-pressed="false">Навык 1</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-2" aria-pressed="false">Навык 2</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-3" aria-pressed="false">Навык 3</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-4" aria-pressed="false">Навык 4</button>
+                    </div>
+                    <div class="skill-tree__row" data-row="2">
+                        <button type="button" class="skill-tree__skill" id="skill-spider-5" aria-pressed="false">Навык 5</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-6" aria-pressed="false">Навык 6</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-7" aria-pressed="false">Навык 7</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-8" aria-pressed="false">Навык 8</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-9" aria-pressed="false">Навык 9</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-10" aria-pressed="false">Навык 10</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-11" aria-pressed="false">Навык 11</button>
+                    </div>
+                    <div class="skill-tree__row" data-row="3">
+                        <button type="button" class="skill-tree__skill" id="skill-spider-12" aria-pressed="false">Навык 12</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-13" aria-pressed="false">Навык 13</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-14" aria-pressed="false">Навык 14</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-15" aria-pressed="false">Навык 15</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-16" aria-pressed="false">Навык 16</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-17" aria-pressed="false">Навык 17</button>
+                        <button type="button" class="skill-tree__skill" id="skill-spider-18" aria-pressed="false">Навык 18</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
