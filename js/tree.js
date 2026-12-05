@@ -1,11 +1,12 @@
+import { BRANCHES, loadSkills } from "./data.js";
+
 const TREE_STORAGE_KEY = "skill-tree-state";
 const MAX_POINTS = 54;
 
 async function loadTree() {
-    const response = await fetch("data/skills.json");
-    const skills = await response.json();
+    const skills = await loadSkills();
 
-    const branches = ["heron", "shark", "spider"];
+    const branches = BRANCHES.map(branch => branch.key);
 
     const styleNames = {
         heron: "Стрелок: дальний бой",
@@ -13,11 +14,9 @@ async function loadTree() {
         spider: "Охотник: скрытность и выживание"
     };
 
-    const branchNames = {
-        heron: "Цапля",
-        shark: "Акула",
-        spider: "Паук"
-    };
+    const branchNames = Object.fromEntries(
+        BRANCHES.map(branch => [branch.key, branch.name])
+    );
 
     // Элементы страницы
     const content = document.getElementById("branch-content");

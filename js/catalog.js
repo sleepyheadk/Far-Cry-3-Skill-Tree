@@ -1,12 +1,7 @@
-async function loadCatalog() {
-    const response = await fetch("data/skills.json");
-    const skills = await response.json();
+import { BRANCHES as branches, loadSkills } from "./data.js";
 
-    const branches = [
-        { key: "heron", name: "Цапля" },
-        { key: "shark", name: "Акула" },
-        { key: "spider", name: "Паук" }
-    ];
+async function loadCatalog() {
+    const skills = await loadSkills();
 
     const searchForm = document.getElementById("catalog-search");
     const searchInput = document.getElementById("skill-search");
