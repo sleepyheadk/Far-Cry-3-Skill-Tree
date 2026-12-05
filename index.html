@@ -1,54 +1,63 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light">
 
 <head>
     <title>Главная - Far Cry 3: Skill Tree</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pages/home.css">
+    <script src="js/theme.js"></script>
 </head>
 
 <body>
     <header class="header">
-        <a class="header__logo" href="index.html">Far Cry 3: Skill Tree</a>
+        <a href="index.html"><img class="header__logo" src="img/logo.png" alt="Far Cry 3: Skill Tree"></a>
         <nav class="header__nav">
-            <a class="header__link--active" href="index.html">Главная</a>
+            <a class="header__link header__link--active" href="index.html">Главная</a>
             <a class="header__link" href="tree.html">Дерево навыков</a>
             <a class="header__link" href="catalog.html">Каталог навыков</a>
             <a class="header__link" href="branches.html">Пути развития</a>
             <a class="header__link" href="about.html">О проекте</a>
         </nav>
-        <button class="header__theme-toggle" type="button">переключить тему</button>
+        <button class="header__theme-toggle" type="button"></button>
     </header>
-    <main class="home">
-        <h1>Far Cry 3: Дерево навыков</h1>
-        <section class="home__section">
-            <h2>Об игре</h2>
-            <p>В Far Cry 3 герой Джейсон Броди за опыт, полученный в заданиях и боях,
+
+    <main class="home container">
+
+        <section class="home__intro">
+            <h1 class="home__title">Far Cry 3: Дерево навыков</h1>
+            <p class="home__text">В Far Cry 3 герой Джейсон Броди за опыт, полученный в заданиях и боях,
                 повышает уровень и получает очки навыков. Их можно вложить в три ветки:
                 «Цаплю» (дальний бой), «Акулу» (штурм и выносливость) и «Паука»
                 (скрытность и выживание), и так выбрать собственный стиль игры.
             </p>
         </section>
-        <section class="home__section">
-            <h2>Возможности</h2>
-            <a class="home__link" href="tree.html">
-                <article class="home__card">
-                    <h3 class="home__card-title">Дерево навыков</h3>
-                    <img class="home__card-image" src="img/tatau.jpg" width="300">
-                </article>
+
+        <section class="home__cards">
+
+            <a class="nav-card" href="tree.html">
+                <img class="nav-card__image" src="img/tree.jpg" alt="Дерево навыков">
+                <div class="nav-card__content">
+                    <h2 class="nav-card__title">Дерево навыков</h2>
+                    <p class="nav-card__description">Изучай навыки и узнавай свой стиль игры.</p>
+                </div>
             </a>
-            <a class="home__link" href="catalog.html">
-                <article class="home__card">
-                    <h3 class="home__card-title">Каталог навыков</h3>
-                    <img class="home__card-image" src="img/tatau.jpg" width="300">
-                </article>
+
+            <a class="nav-card" href="catalog.html">
+                <img class="nav-card__image" src="img/catalog.jpg" alt="Каталог навыков">
+                <div class="nav-card__content">
+                    <h2 class="nav-card__title">Каталог навыков</h2>
+                    <p class="nav-card__description">Смотри подробные описания интересующих тебя навыков.</p>
+                </div>
             </a>
-            <a class="home__link" href="branches.html">
-                <article class="home__card">
-                    <h3 class="home__card-title">Пути развития</h3>
-                    <img class="home__card-image" src="img/tatau.jpg" width="300">
-                </article>
+
+            <a class="nav-card" href="branches.html">
+                <img class="nav-card__image" src="img/branches.jpg" alt="Пути развития">
+                <div class="nav-card__content">
+                    <h2 class="nav-card__title">Пути развития</h2>
+                    <p class="nav-card__description">Узнавай о ветках навыков и выбирай свой стиль.</p>
+                </div>
             </a>
         </section>
     </main>

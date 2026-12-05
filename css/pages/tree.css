@@ -1,0 +1,83 @@
+.tree {
+  padding-block: var(--space-4);
+}
+
+.tree__intro {
+  max-width: 65ch;
+  margin: 0 auto var(--space-4);
+  text-align: center;
+}
+
+.tree__title {
+  margin-bottom: var(--space-2);
+}
+
+.tree__text {
+  color: var(--color-text-muted);
+}
+
+.tree__layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: var(--space-3);
+  align-items: start;                 /* колонки не растягиваются по высоте друг друга */
+}
+
+.tree__body {
+  min-width: 0;                       /* иначе широкое дерево раздвинет колонку и страницу */
+}
+
+/* Область с деревом: прокручивается по горизонтали на узких экранах */
+.tree__viewport {
+  overflow-x: auto;
+  padding: var(--space-4) var(--space-2);
+}
+
+.tree__canvas {
+  --branch-color: var(--color-accent);
+  --node-size: 60px;
+  --node-gap: 15px;                   /* JS читает эти два значения */
+
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), var(--node-size));
+  grid-template-rows: repeat(var(--rows), var(--node-size));
+  gap: var(--node-gap);
+  width: max-content;
+  margin-inline: auto;
+}
+
+.tree__canvas--heron  { --branch-color: var(--color-heron); }
+.tree__canvas--shark  { --branch-color: var(--color-shark); }
+.tree__canvas--spider { --branch-color: var(--color-spider); }
+
+.tree__connections {
+  position: absolute;                 /* не занимает ячейку сетки */
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.tree__line {
+  stroke: var(--branch-color);
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0.25;
+  transition: opacity var(--transition);
+}
+
+.tree__line--active {
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .tree__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .points {
+    position: static;                 /* отключаем sticky, если добавила */
+  }
+}

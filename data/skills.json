@@ -1,0 +1,496 @@
+{
+    "heron": [
+        {
+            "id": "heron_1",
+            "name": "Бомбист",
+            "description": "Рассчитайте время взрыва гранаты, удерживая KEY. Бросьте ее, чтобы она не взорвалась у вас в руках.",
+            "image": "img/skills/heron_1.png",
+            "row": 2,
+            "col": 4,
+            "prerequisites": []
+        },
+        {
+            "id": "heron_2",
+            "name": "Фармацевт",
+            "description": "Изготовленные снадобья будут действовать на XX дольше.",
+            "image": "img/skills/heron_2.png",
+            "row": 2,
+            "col": 3,
+            "prerequisites": ["heron_1"]
+        },
+        {
+            "id": "heron_3",
+            "name": "Мастер-фармацевт",
+            "description": "Изготовленные снадобья будут действовать на XX дольше.",
+            "image": "img/skills/heron_3.png",
+            "row": 2,
+            "col": 2,
+            "prerequisites": ["heron_2"]
+        },
+        {
+            "id": "heron_4",
+            "name": "Стрельба навскидку",
+            "description": "Вы будете точнее стрелять навскидку из пистолетов, пистолетов-пулеметов и дробовиков.",
+            "image": "img/skills/heron_4.png",
+            "row": 1,
+            "col": 4,
+            "prerequisites": ["heron_1"]
+        },
+        {
+            "id": "heron_5",
+            "name": "Всегда под прицелом",
+            "description": "Если вы используете KEY и хотите быстро перезарядить пистолет или снайперскую винтовку, нажмите KEY.",
+            "image": "img/skills/heron_5.png",
+            "row": 1,
+            "col": 3,
+            "prerequisites": ["heron_4"]
+        },
+        {
+            "id": "heron_6",
+            "name": "Эксперт по винтовкам",
+            "description": "Вы будете точнее стрелять навскидку из штурмовых и снайперских винтовок и пулеметов.",
+            "image": "img/skills/heron_6.png",
+            "row": 1,
+            "col": 2,
+            "prerequisites": ["heron_5"]
+        },
+        {
+            "id": "heron_7",
+            "name": "Твёрдая рука",
+            "description": "Нажмите KEY, чтобы перекрестье прицела стало неподвижным в 2 раза дольше при стрельбе из оружия с оптическим прицелом.",
+            "image": "img/skills/heron_7.png",
+            "row": 3,
+            "col": 4,
+            "prerequisites": ["heron_1"]
+        },
+        {
+            "id": "heron_8",
+            "name": "Стрелок-эквилибрист",
+            "description": "Вы можете стрелять из одноручного оружия, скользя по тросу.",
+            "image": "img/skills/heron_8.png",
+            "row": 3,
+            "col": 3,
+            "prerequisites": ["heron_7"]
+        },
+        {
+            "id": "heron_9",
+            "name": "Мягкая посадка",
+            "description": "При падении с высоты получаемый вами урон уменьшается на XX.",
+            "image": "img/skills/heron_9.png",
+            "row": 3,
+            "col": 2,
+            "prerequisites": ["heron_8"]
+        },
+        {
+            "id": "heron_10",
+            "name": "Хладнокровный",
+            "description": "Стационарное оружие будет не так быстро перегреваться при стрельбе.",
+            "image": "img/skills/heron_10.png",
+            "row": 3,
+            "col": 1,
+            "prerequisites": ["heron_9"]
+        },
+        {
+            "id": "heron_11",
+            "name": "Глубокий вдох",
+            "description": "Вы сможете дольше оставаться под водой без глотка свежего воздуха.",
+            "image": "img/skills/heron_11.png",
+            "row": 3,
+            "col": 5,
+            "prerequisites": ["heron_7"]
+        },
+        {
+            "id": "heron_12",
+            "name": "Контроль дыхания",
+            "description": "Нажмите KEY, чтобы перекрестье прицела стало неподвижным в 4 раза дольше при стрельбе из оружия с оптическим прицелом.",
+            "image": "img/skills/heron_12.png",
+            "row": 3,
+            "col": 6,
+            "prerequisites": ["heron_11"]
+        },
+        {
+            "id": "heron_13",
+            "name": "Марафонец",
+            "description": "Вы сможете бесконечно долго бежать с ускорением, нажав KEY.",
+            "image": "img/skills/heron_13.png",
+            "row": 3,
+            "col": 7,
+            "prerequisites": ["heron_12"]
+        },
+        {
+            "id": "heron_14",
+            "name": "Убийство ударом сверху",
+            "description": "Нажмите KEY, чтобы прыгнуть сверху на врага и убить его. 5х XP за убийство.",
+            "image": "img/skills/heron_14.png",
+            "row": 2,
+            "col": 5,
+            "prerequisites": ["heron_1"]
+        },
+        {
+            "id": "heron_15",
+            "name": "Убийство ударом снизу",
+            "description": "Щелкните KEY, чтобы убить врага, стоящего выше на уступе. 5х XP за убийство.",
+            "image": "img/skills/heron_15.png",
+            "row": 2,
+            "col": 6,
+            "prerequisites": ["heron_14"]
+        },
+        {
+            "id": "heron_16",
+            "name": "Двойное убийство сверху",
+            "description": "Нажмите KEY, чтобы сверху прыгнуть на двух врагов и убить их. 7.5х XP за убийство.",
+            "image": "img/skills/heron_16.png",
+            "row": 2,
+            "col": 7,
+            "prerequisites": ["heron_15"]
+        },
+        {
+            "id": "heron_17",
+            "name": "Двойное убийство снизу",
+            "description": "Щелкните KEY, чтобы убить двух врагов, стоящих выше на уступе. 7.5х XP за убийство.",
+            "image": "img/skills/heron_17.png",
+            "row": 2,
+            "col": 8,
+            "prerequisites": ["heron_16"]
+        },
+        {
+            "id": "heron_18",
+            "name": "Убийство с кражей оружия",
+            "description": "Украдите у врага пистолет и убейте всех противников, находящихся рядом. 5х XP за убийство из пистолета.",
+            "image": "img/skills/heron_18.png",
+            "row": 1,
+            "col": 7,
+            "prerequisites": ["heron_16"]
+        }
+    ],
+
+    "shark": [
+        {
+            "id": "shark_1",
+            "name": "Бесшумное убийство",
+            "description": "Щелкните KEY, чтобы тихо убить врага со спины. 3х XP за убийство.",
+            "image": "img/skills/shark_1.png",
+            "row": 2,
+            "col": 6,
+            "prerequisites": []
+        },
+        {
+            "id": "shark_2",
+            "name": "Физическая подготовка",
+            "description": "Получите дополнительную ячейку здоровья.",
+            "image": "img/skills/shark_2.png",
+            "row": 1,
+            "col": 6,
+            "prerequisites": ["shark_1"]
+        },
+        {
+            "id": "shark_3",
+            "name": "Улучшенная первая помощь",
+            "description": "Если у вас нет целебных снадобий, зажмите KEY, чтобы оказать себе первую помощь и восстановить XX ячеек здоровья.",
+            "image": "img/skills/shark_3.png",
+            "row": 1,
+            "col": 5,
+            "prerequisites": ["shark_2"]
+        },
+        {
+            "id": "shark_4",
+            "name": "Улучшенная физподготовка",
+            "description": "Получите дополнительную ячейку здоровья.",
+            "image": "img/skills/shark_4.png",
+            "row": 1,
+            "col": 4,
+            "prerequisites": ["shark_3"]
+        },
+        {
+            "id": "shark_5",
+            "name": "Продвинутая первая помощь",
+            "description": "Если у вас нет целебных снадобий, зажмите KEY, чтобы оказать себе первую помощь и восстановить XX ячеек здоровья.",
+            "image": "img/skills/shark_5.png",
+            "row": 1,
+            "col": 3,
+            "prerequisites": ["shark_4"]
+        },
+        {
+            "id": "shark_6",
+            "name": "Эксперт по физподготовке",
+            "description": "Получите дополнительную ячейку здоровья.",
+            "image": "img/skills/shark_6.png",
+            "row": 1,
+            "col": 2,
+            "prerequisites": ["shark_5"]
+        },
+        {
+            "id": "shark_7",
+            "name": "Мастер по физподготовке",
+            "description": "Получите дополнительную ячейку здоровья.",
+            "image": "img/skills/shark_7.png",
+            "row": 1,
+            "col": 1,
+            "prerequisites": ["shark_6"]
+        },
+        {
+            "id": "shark_8",
+            "name": "Адреналин",
+            "description": "Частично поврежденные ячейки здоровья регенерируют на XX быстрее.",
+            "image": "img/skills/shark_8.png",
+            "row": 2,
+            "col": 5,
+            "prerequisites": ["shark_1"]
+        },
+        {
+            "id": "shark_9",
+            "name": "Полевой врач",
+            "description": "Целебные снадобья будут восстанавливать следующее количество ячеек здоровья — XX.",
+            "image": "img/skills/shark_9.png",
+            "row": 2,
+            "col": 4,
+            "prerequisites": ["shark_8"]
+        },
+        {
+            "id": "shark_10",
+            "name": "Полевой хирург",
+            "description": "Целебные снадобья будут восстанавливать следующее количество ячеек здоровья — XX.",
+            "image": "img/skills/shark_10.png",
+            "row": 3,
+            "col": 4,
+            "prerequisites": ["shark_9"]
+        },
+        {
+            "id": "shark_11",
+            "name": "На все пуговицы",
+            "description": "Правильно носите броню, чтобы она поглощала на XX больше урона.",
+            "image": "img/skills/shark_11.png",
+            "row": 3,
+            "col": 3,
+            "prerequisites": ["shark_10"]
+        },
+        {
+            "id": "shark_12",
+            "name": "Адреналиновый всплеск",
+            "description": "Частично поврежденные ячейки здоровья регенерируют на XX быстрее.",
+            "image": "img/skills/shark_12.png",
+            "row": 3,
+            "col": 2,
+            "prerequisites": ["shark_11"]
+        },
+        {
+            "id": "shark_13",
+            "name": "Бронированный",
+            "description": "Получайте на XX меньше повреждений от взрывчатки.",
+            "image": "img/skills/shark_13.png",
+            "row": 2,
+            "col": 7,
+            "prerequisites": ["shark_1"]
+        },
+        {
+            "id": "shark_14",
+            "name": "Несгораемый",
+            "description": "Получайте на XX меньше повреждений от огня.",
+            "image": "img/skills/shark_14.png",
+            "row": 1,
+            "col": 7,
+            "prerequisites": ["shark_13"]
+        },
+        {
+            "id": "shark_15",
+            "name": "Водитель-ловкач",
+            "description": "Транспортные средства под вашим управлением будут получать на XX меньше повреждений.",
+            "image": "img/skills/shark_15.png",
+            "row": 2,
+            "col": 8,
+            "prerequisites": ["shark_13"]
+        },
+        {
+            "id": "shark_16",
+            "name": "Серийное убийство",
+            "description": "Бесшумно убейте нескольких врагов, расправляясь с ними по очереди. 10х XP за каждое следующее убийство в цепи.",
+            "image": "img/skills/shark_16.png",
+            "row": 3,
+            "col": 6,
+            "prerequisites": ["shark_1"]
+        },
+        {
+            "id": "shark_17",
+            "name": "Трюк с гранатой",
+            "description": "Вытащите чеку у гранаты на поясе врага и оттолкните его. 5х XP за каждое убийство гранатой.",
+            "image": "img/skills/shark_17.png",
+            "row": 3,
+            "col": 7,
+            "prerequisites": ["shark_16"]
+        },
+        {
+            "id": "shark_18",
+            "name": "Убийство тяжеловесов",
+            "description": "Щелкните KEY, чтобы убить пулеметчика или огнеметчика. 3х XP за убийство.",
+            "image": "img/skills/shark_18.png",
+            "row": 3,
+            "col": 8,
+            "prerequisites": ["shark_17"]
+        }
+    ],
+
+    "spider": [
+        {
+            "id": "spider_1",
+            "name": "Быстрее ветра",
+            "description": "Нажмите KEY во время бега, чтобы провести подкат.",
+            "image": "img/skills/spider_1.png",
+            "row": 2,
+            "col": 5,
+            "prerequisites": []
+        },
+        {
+            "id": "spider_2",
+            "name": "Опытный лучник",
+            "description": "Во время прицеливания вам будет проще удерживать лук в неподвижном положении.",
+            "image": "img/skills/spider_2.png",
+            "row": 2,
+            "col": 4,
+            "prerequisites": ["spider_1"]
+        },
+        {
+            "id": "spider_3",
+            "name": "Мастер-лучник",
+            "description": "Вы сможете доставать и накладывать на тетиву стрелы на XX быстрее.",
+            "image": "img/skills/spider_3.png",
+            "row": 2,
+            "col": 3,
+            "prerequisites": ["spider_2"]
+        },
+        {
+            "id": "spider_4",
+            "name": "Опытный пловец",
+            "description": "Плывите на XX быстрее, нажимая KEY в воде.",
+            "image": "img/skills/spider_4.png",
+            "row": 3,
+            "col": 5,
+            "prerequisites": ["spider_1"]
+        },
+        {
+            "id": "spider_5",
+            "name": "Бег сквозь джунгли",
+            "description": "Двигайтесь быстрее, в положении пригнувшись.",
+            "image": "img/skills/spider_5.png",
+            "row": 3,
+            "col": 4,
+            "prerequisites": ["spider_4"]
+        },
+        {
+            "id": "spider_6",
+            "name": "Поступь ниндзя",
+            "description": "Вы будете заметно тише ходить и бегать.",
+            "image": "img/skills/spider_6.png",
+            "row": 3,
+            "col": 3,
+            "prerequisites": ["spider_5"]
+        },
+        {
+            "id": "spider_7",
+            "name": "Падальщик",
+            "description": "Вы сможете быстро спрятать тело после бесшумного убийства противника.",
+            "image": "img/skills/spider_7.png",
+            "row": 1,
+            "col": 5,
+            "prerequisites": ["spider_1"]
+        },
+        {
+            "id": "spider_8",
+            "name": "Перезарядка на бегу",
+            "description": "Удерживайте KEY, чтобы на бегу перезарядить оружие.",
+            "image": "img/skills/spider_8.png",
+            "row": 1,
+            "col": 4,
+            "prerequisites": ["spider_7"]
+        },
+        {
+            "id": "spider_9",
+            "name": "Ловкие пальцы",
+            "description": "Перезаряжайте пистолеты, пистолеты-пулеметы и дробовики на XX быстрее.",
+            "image": "img/skills/spider_9.png",
+            "row": 1,
+            "col": 3,
+            "prerequisites": ["spider_8"]
+        },
+        {
+            "id": "spider_10",
+            "name": "Быстрая смена",
+            "description": "Быстрее меняйте оружие и принимайте положение для стрельбы при помощи KEY.",
+            "image": "img/skills/spider_10.png",
+            "row": 1,
+            "col": 2,
+            "prerequisites": ["spider_9"]
+        },
+        {
+            "id": "spider_11",
+            "name": "Ловкие руки",
+            "description": "Перезаряжайте штурмовые и снайперские винтовки и пулеметы на XX быстрее.",
+            "image": "img/skills/spider_11.png",
+            "row": 1,
+            "col": 1,
+            "prerequisites": ["spider_10"]
+        },
+        {
+            "id": "spider_12",
+            "name": "Убийство ножом",
+            "description": "Убейте врага, затем, используя его нож, убейте другого противника. 5х XP за каждое убийство ножом.",
+            "image": "img/skills/spider_12.png",
+            "row": 1,
+            "col": 6,
+            "prerequisites": ["spider_7"]
+        },
+        {
+            "id": "spider_13",
+            "name": "Собиратель трофеев",
+            "description": "Автоматически обыскивайте убитого врага после быстрого убийства.",
+            "image": "img/skills/spider_13.png",
+            "row": 1,
+            "col": 7,
+            "prerequisites": ["spider_12"]
+        },
+        {
+            "id": "spider_14",
+            "name": "Ботаник",
+            "description": "Собирайте в два раза больше ингредиентов с растений.",
+            "image": "img/skills/spider_14.png",
+            "row": 2,
+            "col": 6,
+            "prerequisites": ["spider_1"]
+        },
+        {
+            "id": "spider_15",
+            "name": "Зоолог",
+            "description": "Получайте в два раза больше предметов, когда снимаете шкуры с животных.",
+            "image": "img/skills/spider_15.png",
+            "row": 2,
+            "col": 7,
+            "prerequisites": ["spider_14"]
+        },
+        {
+            "id": "spider_16",
+            "name": "Каменная стена",
+            "description": "Получайте меньше повреждений при нападении животных, а врагам будет сложнее сбить вас с ног.",
+            "image": "img/skills/spider_16.png",
+            "row": 3,
+            "col": 7,
+            "prerequisites": ["spider_15"]
+        },
+        {
+            "id": "spider_17",
+            "name": "Сборщик налогов",
+            "description": "Находите больше денег на убитых вами врагах.",
+            "image": "img/skills/spider_17.png",
+            "row": 2,
+            "col": 8,
+            "prerequisites": ["spider_15"]
+        },
+        {
+            "id": "spider_18",
+            "name": "Торговец",
+            "description": "Продавая предметы в магазине, получайте на XX больше денег.",
+            "image": "img/skills/spider_18.png",
+            "row": 3,
+            "col": 8,
+            "prerequisites": ["spider_17"]
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+:root {
+  --font-heading: "RubikDirt", sans-serif;
+  --font-body: "Rubik", Arial, sans-serif;
+
+  --fs-body: 1rem;
+  --fs-h1: clamp(1.5rem, 4vw, 2.25rem);
+  --fs-h2: clamp(1.5rem, 3vw, 2.25rem);
+  --fs-h3: 1.25rem;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+
+  --radius: 8px;
+  --transition: 0.2s ease;
+  --header-height: 52px;
+
+  --color-heron: #2b8a9e;   
+  --color-shark: #c92a2a;
+  --color-spider: #6a9a2f;
+}
+
+
+:root,
+[data-theme="light"] {
+  --color-bg: #f3efe6;
+  --color-surface: #ffffff;
+  --color-text: #1d2a22;
+  --color-text-muted: #5b6b61;
+  --color-accent: #d9480f;
+  --color-border: #d8d2c4;
+  --shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+}
+
+
+[data-theme="dark"] {
+  --color-bg: #0f1613;
+  --color-surface: #1a2420;
+  --color-text: #e8efe9;
+  --color-text-muted: #9aaba0;
+  --color-accent: #ff8a3d;
+  --color-border: #2c3b34;
+  --shadow: 0 4px 16px rgb(0 0 0 / 0.5);
+}

@@ -1,0 +1,31 @@
+.skill-card {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: var(--space-2);
+  align-items: start;
+  padding: var(--space-2);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--branch-color, var(--color-accent));
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.skill-card__image {
+  grid-row: 1 / span 2;
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.skill-card__title {
+  grid-column: 2;
+  margin-bottom: var(--space-1);
+  font-size: 1.1rem;
+}
+
+.skill-card__text {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "RubikDirt";
+  src: url("../../fonts/RubikDirt.ttf") format("truetype");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Rubik";
+  src: url("../../fonts/Rubik.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}

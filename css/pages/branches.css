@@ -1,0 +1,21 @@
+.branches {
+  padding-block: var(--space-4);
+}
+
+.branches__title {
+  text-align: center;
+}
+
+.branches__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+@media (max-width: 900px) {
+  .branches__list { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .branches__list { grid-template-columns: 1fr; }
+}

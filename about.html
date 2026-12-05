@@ -1,26 +1,111 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light">
 
 <head>
-    <title>О проекте - Far Cry 3: Skill Tree</title>
     <meta charset="UTF-8">
+    <title>О проекте - Far Cry 3: Skill Tree</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" type="text/css" href="css/pages/about.css">
+    <script src="js/theme.js"></script>
 </head>
 
 <body>
     <header class="header">
-        <a class="header__logo" href="index.html">Far Cry 3: Skill Tree</a>
+        <a href="index.html"><img class="header__logo" src="img/logo.png" alt="Far Cry 3: Skill Tree"></a>
         <nav class="header__nav">
             <a class="header__link" href="index.html">Главная</a>
             <a class="header__link" href="tree.html">Дерево навыков</a>
             <a class="header__link" href="catalog.html">Каталог навыков</a>
             <a class="header__link" href="branches.html">Пути развития</a>
-            <a class="header__link--active" href="about.html">О проекте</a>
+            <a class="header__link header__link--active" href="about.html">О проекте</a>
         </nav>
-        <button class="header__theme-toggle" type="button">переключить тему</button>
+        <button class="header__theme-toggle" type="button"></button>
     </header>
-    <h1>О проекте</h1>
+
+    <main class="about container">
+        <h1 class="about__title">О проекте</h1>
+
+        <section class="about__section">
+            <h3 class="about__heading">О сайте</h3>
+            <p class="about__text">
+                Far Cry 3: Skill Tree - визуализация дерева навыков
+                персонажа игры Far Cry 3. Здесь можно изучить интерактивное дерево навыков
+                и распределить очки между ветками, найти нужный навык в каталоге
+                и сравнить три пути развития персонажа: «Цаплю», «Акулу» и «Паука».
+            </p>
+        </section>
+
+        <section class="about__section">
+            <h3 class="about__heading">Разделы сайта</h3>
+            <ul class="about__list">
+                <li><a class="about__link" href="tree.html">Дерево навыков</a> - распределение очков
+                    и определение своего стиля игры;</li>
+                <li><a class="about__link" href="catalog.html">Каталог навыков</a> - описания навыков
+                    с поиском по названию;</li>
+                <li><a class="about__link" href="branches.html">Пути развития</a> - краткий обзор
+                    трёх веток.</li>
+            </ul>
+        </section>
+
+        <section class="about__section">
+            <h3 class="about__heading">Технологии</h3>
+            <p class="about__text">
+                Сайт написан на HTML5, CSS3 и JavaScript без фреймворков.
+                Классы названы по методологии БЭМ, стили организованы по ITCSS,
+                данные о навыках хранятся в локальном JSON-файле,
+                а выбранные навыки и тема сохраняются в localStorage браузера.
+                Вёрстка адаптивная, есть светлая и тёмная темы.
+            </p>
+        </section>
+
+        <section class="about__section">
+            <h3 class="about__heading">Авторские права</h3>
+            <p class="about__text">
+                Это учебный проект, выполненный в рамках курсовой работы
+                по дисциплине «Проектирование и разработка клиентских частей
+                интернет-ресурсов». Он не является коммерческим, не приносит
+                дохода и не предназначен для распространения.
+            </p>
+            <p class="about__text">
+                Far Cry 3, названия навыков, их описания, иконки и другие игровые
+                материалы принадлежат Ubisoft Entertainment. Автор сайта не связан
+                с Ubisoft, и проект не одобрен и не поддерживается правообладателем.
+                Игровые материалы используются только в учебных и информационных целях.
+                Если правообладатель сочтёт использование некорректным, материалы
+                будут удалены.
+            </p>
+            <p class="about__text">
+                Исходный код сайта (разметка, стили и скрипты) написан автором самостоятельно.
+            </p>
+        </section>
+
+        <section class="about__section">
+            <h3 class="about__heading">Автор</h3>
+            <dl class="about__details">
+                <dt>Автор</dt>
+                <dd>Костава Софья Александровна</dd>
+
+                <dt>Группа</dt>
+                <dd>ИКБО-20-25</dd>
+
+                <dt>Университет</dt>
+                <dd>МИРЭА - Российский технологический университет</dd>
+
+                <dt>Год</dt>
+                <dd>2026</dd>
+
+                <dt>Руководитель</dt>
+                <dd>TODO: ФИО преподавателя</dd>
+            </dl>
+
+            <ul class="about__links">
+                <li><a class="about__link" href="TODO-ссылка-на-vk" target="_blank" rel="noopener">ВКонтакте</a></li>
+                <li><a class="about__link" href="TODO-ссылка-на-telegram" target="_blank" rel="noopener">Telegram</a></li>
+                <li><a class="about__link" href="TODO-ссылка-на-github" target="_blank" rel="noopener">GitHub</a></li>
+            </ul>
+        </section>
+    </main>
 </body>
 
 </html>

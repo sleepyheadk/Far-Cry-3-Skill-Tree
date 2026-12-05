@@ -1,0 +1,35 @@
+.branch-card {
+  --branch-color: var(--color-accent);   /* цвет по умолчанию */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--branch-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.branch-card--heron  { --branch-color: var(--color-heron); }
+.branch-card--shark  { --branch-color: var(--color-shark); }
+.branch-card--spider { --branch-color: var(--color-spider); }
+
+.branch-card__image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background-color: var(--color-bg);
+}
+
+.branch-card__content {
+  padding: var(--space-3);
+}
+
+.branch-card__title {
+  margin-bottom: var(--space-1);
+  color: var(--branch-color);
+}
+
+.branch-card__text {
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,83 @@
+.about {
+  max-width: 800px;                     /* узкая колонка для читаемого текста */
+  padding-block: var(--space-4);
+}
+
+.about__title {
+  margin-bottom: var(--space-4);
+  text-align: center;
+}
+
+.about__section {
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.about__heading {
+  margin-bottom: var(--space-2);
+  color: var(--color-accent);
+}
+
+.about__text {
+  color: var(--color-text-muted);
+}
+
+.about__text + .about__text {
+  margin-top: var(--space-2);
+}
+
+.about__list {
+  display: grid;
+  gap: var(--space-1);
+  padding-left: var(--space-3);
+  list-style: disc;
+  color: var(--color-text-muted);
+}
+
+.about__link {
+  color: var(--color-accent);
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--transition);
+}
+
+.about__link:hover {
+  border-bottom-color: var(--color-accent);
+}
+
+/* Данные об авторе: название слева, значение справа */
+.about__details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-1) var(--space-3);
+  margin: 0 0 var(--space-2);
+}
+
+.about__details dt {
+  color: var(--color-text-muted);
+}
+
+.about__details dd {
+  margin: 0;
+  font-weight: 500;
+}
+
+.about__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+}
+
+@media (max-width: 600px) {
+  .about__details {
+    grid-template-columns: 1fr;         /* на телефоне подпись над значением */
+    gap: 0;
+  }
+
+  .about__details dd {
+    margin-bottom: var(--space-1);
+  }
+}

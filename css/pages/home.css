@@ -1,0 +1,33 @@
+.home {
+  padding-block: var(--space-4);
+}
+
+.home__intro {
+  max-width: 100ch;
+  margin-inline: auto;
+  margin-bottom: var(--space-3);
+  text-align: center;
+}
+
+.home__title {
+  margin-bottom: var(--space-2);
+}
+
+.home__text {
+  color: var(--color-text-muted);
+}
+
+.home__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+@media (max-width: 900px) {
+  .home__cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .home__cards { grid-template-columns: 1fr; }
+  .home { padding-block: var(--space-4); }
+}

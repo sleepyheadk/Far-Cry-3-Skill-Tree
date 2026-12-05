@@ -1,52 +1,68 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light">
 
 <head>
     <title>Пути развития - Far Cry 3: Skill Tree</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/pages/branches.css">
+    <script src="js/theme.js"></script>
 </head>
 
 <body>
     <header class="header">
-        <a class="header__logo" href="index.html">Far Cry 3: Skill Tree</a>
+        <a href="index.html"><img class="header__logo" src="img/logo.png" alt="Far Cry 3: Skill Tree"></a>
         <nav class="header__nav">
             <a class="header__link" href="index.html">Главная</a>
             <a class="header__link" href="tree.html">Дерево навыков</a>
             <a class="header__link" href="catalog.html">Каталог навыков</a>
-            <a class="header__link--active" href="branches.html">Пути развития</a>
+            <a class="header__link header__link--active" href="branches.html">Пути развития</a>
             <a class="header__link" href="about.html">О проекте</a>
         </nav>
-        <button class="header__theme-toggle" type="button">переключить тему</button>
+        <button class="header__theme-toggle" type="button"></button>
     </header>
-    <main class="branches">
-        <h1>Пути развития</h1>
-        <section>
-            <article class="branches__article">
-                <h2>Цапля</h2>
-                <p>
-                    Навыки цапли улучшают атаки с больших расстояний,
-                    подвижность, владение оружием и позволяют быстро убивать
-                    врагов при атаке снизу или сверху.
-                </p>
+    <main class="branches container">
+        <h1 class="branches__title">Пути развития</h1>
+
+        <section class="branches__list">
+
+            <article class="branch-card branch-card--heron">
+                <img class="branch-card__image" src="img/heron-relic.jpg" alt="">
+                <div class="branch-card__content">
+                    <h2 class="branch-card__title">Цапля</h2>
+                    <p class="branch-card__text">
+                        Навыки цапли улучшают атаки с больших расстояний,
+                        подвижность, владение оружием и позволяют быстро убивать
+                        врагов при атаке снизу или сверху.
+                    </p>
+                </div>
             </article>
-            <article class="branches__article">
-                <h2>Акула</h2>
-                <p>
-                    Навыки этого пути улучшают здоровье, защиту и
-                    умение восстанавливаться после повреждений.
-                    Они также учат агрессивным мгновенным убийствам.
-                </p>
+
+            <article class="branch-card branch-card--shark">
+                <img class="branch-card__image" src="img/shark-relic.jpg" alt="">
+                <div class="branch-card__content">
+                    <h2 class="branch-card__title">Акула</h2>
+                    <p class="branch-card__text">
+                        Навыки этого пути улучшают здоровье, защиту и
+                        умение восстанавливаться после повреждений.
+                        Они также учат агрессивным мгновенным убийствам.
+                    </p>
+                </div>
             </article>
-            <article class="branches__article">
-                <h2>Паук</h2>
-                <p>
-                    Навыки паука улучшают умения, связанные со
-                    скрытностью и выживанием, помогающие охотиться,
-                    добывать трофеи и обращаться с оружием.
-                </p>
+
+            <article class="branch-card branch-card--spider">
+                <img class="branch-card__image" src="img/spider-relic.jpg" alt="">
+                <div class="branch-card__content">
+                    <h2 class="branch-card__title">Паук</h2>
+                    <p class="branch-card__text">
+                        Навыки паука улучшают умения, связанные со
+                        скрытностью и выживанием, помогающие охотиться,
+                        добывать трофеи и обращаться с оружием.
+                    </p>
+                </div>
             </article>
+
         </section>
     </main>
 </body>

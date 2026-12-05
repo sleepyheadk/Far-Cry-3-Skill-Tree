@@ -1,0 +1,32 @@
+.branch-tabs {
+  display: flex;
+  gap: var(--space-1);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.branch-tabs__button {
+  --branch-color: var(--color-accent);
+  flex: 1;
+  padding: var(--space-2);
+  margin-bottom: -1px;               /* полоска накрывает общую линию */
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  border-bottom: 3px solid transparent;
+  transition: color var(--transition), border-color var(--transition);
+}
+
+.branch-tabs__button--heron  { --branch-color: var(--color-heron); }
+.branch-tabs__button--shark  { --branch-color: var(--color-shark); }
+.branch-tabs__button--spider { --branch-color: var(--color-spider); }
+
+.branch-tabs__button:hover {
+  color: var(--color-text);
+}
+
+.branch-tabs__button--active {
+  color: var(--branch-color);
+  border-bottom-color: var(--branch-color);
+}

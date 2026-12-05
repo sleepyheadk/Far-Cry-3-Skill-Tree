@@ -1,44 +1,45 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light">
 
 <head>
     <title>Каталог навыков - Far Cry 3: Skill Tree</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" href="css/pages/catalog.css">
+    <script src="js/theme.js"></script>
 </head>
 
 <body>
     <header class="header">
-        <a class="header__logo" href="index.html">Far Cry 3: Skill Tree</a>
+        <a href="index.html"><img class="header__logo" src="img/logo.png" alt="Far Cry 3: Skill Tree"></a>
         <nav class="header__nav">
             <a class="header__link" href="index.html">Главная</a>
             <a class="header__link" href="tree.html">Дерево навыков</a>
-            <a class="header__link--active" href="catalog.html">Каталог навыков</a>
+            <a class="header__link header__link--active" href="catalog.html">Каталог навыков</a>
             <a class="header__link" href="branches.html">Пути развития</a>
             <a class="header__link" href="about.html">О проекте</a>
         </nav>
-        <button class="header__theme-toggle" type="button">переключить тему</button>
+        <button class="header__theme-toggle" type="button"></button>
     </header>
-    <main class="catalog">
+    <main class="catalog container">
         <section class="catalog__intro">
-            <h1>Каталог навыков</h1>
-            <p>Узнайте подробную информацию об интересующем вас навыке.</p>
+            <h1 class="catalog__title">Каталог навыков</h1>
+            <p class="catalog__text">Узнайте подробную информацию об интересующем вас навыке.</p>
         </section>
-        <!--add filter, remove h2 and only leave skill cards and filter-->
-        <section class="catalog__section">
-            <h2>Цапля</h2>
-            <div class="catalog__grid" id="catalog-heron"></div>
-        </section>
-        <section class="catalog__section">
-            <h2>Акула</h2>
-            <div class="catalog__grid" id="catalog-shark"></div>
-        </section>
-        <section class="catalog__section">
-            <h2>Паук</h2>
-            <div class="catalog__grid" id="catalog-spider"></div>
-        </section>
+
+        <form class="search-form" id="catalog-search">
+            <label class="search-form__label" for="skill-search">Поиск навыка</label>
+            <div class="search-form__row">
+                <input class="search-form__input" type="search" id="skill-search"
+                    placeholder="Введите название навыка...">
+                <button class="search-form__button" type="submit">Найти</button>
+            </div>
+        </form>
+
+        <div class="catalog__results" id="catalog-results"></div>
     </main>
+    <script src="js/catalog.js"></script>
 </body>
 
 </html>
