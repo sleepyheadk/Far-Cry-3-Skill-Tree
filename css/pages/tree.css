@@ -78,6 +78,6 @@
   }
 
   .points {
-    position: static;                 /* отключаем sticky, если добавила */
+    position: static;                 
   }
 }
